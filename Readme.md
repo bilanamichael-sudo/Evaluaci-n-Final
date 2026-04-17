@@ -1,8 +1,8 @@
 # Proyecto Colaborativo
 ## Descripción
-Sitio web base para práctica de Git.
+Evaluacion Final 
 ## Equipo
-Desarrolladores: [Nombre A] y [Nombre B]
+Desarrolladores: [Michael A] y [Joel B]
 ## Estado
 
 En desarrollo
